@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía - Proyecto de Diseño de Software</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --bg-color: #ecf0f1;
+            --text-color: #333;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .infographic-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header h2 {
+            font-size: 1.2em;
+            font-weight: 300;
+            color: #bdc3c7;
+        }
+
+        .team-badge {
+            display: inline-block;
+            background-color: var(--accent-color);
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+
+        .section {
+            padding: 30px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .section:last-child {
+            border-bottom: none;
+        }
+
+        .section-title {
+            color: var(--primary-color);
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+        }
+
+        .tech-card {
+            background: var(--bg-color);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            border-left: 4px solid var(--secondary-color);
+            font-weight: bold;
+        }
+
+        .arch-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .layer {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        .layer h3 {
+            color: var(--secondary-color);
+            margin-bottom: 5px;
+        }
+
+        .arrow {
+            text-align: center;
+            color: var(--secondary-color);
+            font-size: 1.5em;
+            margin: -5px 0;
+        }
+
+        .feature-list {
+            list-style: none;
+        }
+
+        .feature-list li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 10px;
+        }
+
+        .feature-list li::before {
+            content: "✓";
+            color: var(--secondary-color);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .footer {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+
+        .footer a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        /* Ocultar etiquetas de sistema para no afectar el diseño visual */
+        .oculto {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="infographic-container">
+        
+        <header class="header">
+            <h1>Diseño de Software <span class="oculto">[cite: 1]</span></h1>
+            <h2>Módulo: Gestión de Pacientes y Navegación <span class="oculto">[cite: 3]</span></h2>
+            <div class="team-badge">Grupo: Error 404 team <span class="oculto">[cite: 4]</span></div>
+        </header>
+
+        <section class="section">
+            <h2 class="section-title">🎯 Objetivo del Sistema</h2>
+            <p>Desarrollar una aplicación de escritorio que permita realizar consultas y manipulación de datos utilizando Entity Framework como herramienta ORM, conectándose a bases de datos relacionales en SQL Server. <span class="oculto">[cite: 14, 17]</span></p>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">💻 Tecnologías Utilizadas <span class="oculto">[cite: 24]</span></h2>
+            <div class="tech-grid">
+                <div class="tech-card">Lenguaje: C# <span class="oculto">[cite: 25]</span></div>
+                <div class="tech-card">Plataforma: Windows Forms <span class="oculto">[cite: 26]</span></div>
+                <div class="tech-card">ORM: Entity Framework <span class="oculto">[cite: 27]</span></div>
+                <div class="tech-card">Base de Datos: SQL Server <span class="oculto">[cite: 28]</span></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">🏗️ Arquitectura en Capas <span class="oculto">[cite: 29]</span></h2>
+            <div class="arch-container">
+                <div class="layer">
+                    <h3>Capa de Presentación (UI) <span class="oculto">[cite: 31]</span></h3>
+                    <p>Interacción con el usuario mediante formularios y visualización con DataGridView. <span class="oculto">[cite: 32]</span></p>
+                </div>
+                <div class="arrow">↓</div>
+                <div class="layer">
+                    <h3>Capa de Lógica de Negocio (BLL) <span class="oculto">[cite: 33]</span></h3>
+                    <p>Procesamiento de datos, validaciones y reglas de negocio. <span class="oculto">[cite: 34]</span></p>
+                </div>
+                <div class="arrow">↓</div>
+                <div class="layer">
+                    <h3>Capa de Acceso a Datos (DAL) <span class="oculto">[cite: 35]</span></h3>
+                    <p>Comunicación con la base de datos mediante clases mapeadas de Entity Framework. <span class="oculto">[cite: 36]</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">⚙️ Implementación y Consultas</h2>
+            <ul class="feature-list">
+                <li><strong>Mapeo ORM:</strong> Configuración de claves primarias, foráneas y propiedades de navegación. <span class="oculto">[cite: 38, 41, 42, 43]</span></li>
+                <li><strong>Consultas con LINQ:</strong> Manipulación de datos evitando el uso directo de código SQL en la aplicación. <span class="oculto">[cite: 45]</span></li>
+                <li><strong>Procedimientos Almacenados:</strong> Ejecución de búsquedas organizadas en las bases de datos Northwind y Pubs. <span class="oculto">[cite: 133]</span></li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">✅ Conclusiones <span class="oculto">[cite: 281]</span></h2>
+            <p>El uso de Entity Framework simplificó la interacción con la base de datos al facilitar el desarrollo mediante el uso de objetos. <span class="oculto">[cite: 282]</span> Asimismo, la arquitectura en capas permitió un código más limpio, mantenible y escalable. <span class="oculto">[cite: 283]</span></p>
+        </section>
+
+        <footer class="footer">
+            <p>Desarrolladores: Amaru Josué Laime Yunguri, Huallpayunca Carrión Omar Sebastian, Diaz Ttito Julio Cesar, Llerena Fernandez Kevin Jesus <span class="oculto">[cite: 6, 7, 8, 9]</span></p>
+            <p>Universidad Continental | Cusco, Perú 2026 <span class="oculto">[cite: 2, 10]</span></p>
+            <p style="margin-top: 10px;">
+                🔗 <a href="https://github.com/drakosal/Examen-Parcial-DS" target="_blank">Repositorio de GitHub <span class="oculto">[cite: 284, 285]</span></a>
+            </p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
